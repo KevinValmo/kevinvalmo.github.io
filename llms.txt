@@ -1,0 +1,23 @@
+# Kevin Valmorbida
+
+> Full stack software engineer near Vicenza, working in Padua, Italy. He builds business applications on .NET and Angular: ASP.NET Core APIs, Angular front ends, SQL databases and the integrations between the systems of a company. Consultant and developer for almost eight years; author of open source tools for .NET developers and AI agents.
+
+## Open source
+
+- [Function Injection](https://kevinvalmo.github.io/function-injection/): a .NET library where every operation is a function, registered by a source generator and as fast as an interface call ([llms.txt](https://kevinvalmo.github.io/function-injection/llms.txt))
+- [dbmcp](https://kevinvalmo.github.io/dbmcp/): an MCP server for Windows and Linux that gives an AI agent read-only access to SQL Server, PostgreSQL, SQLite and Oracle ([llms.txt](https://kevinvalmo.github.io/dbmcp/llms.txt))
+
+## Apps
+
+- [Euthymia](https://play.google.com/store/apps/details?id=com.euthymia.app): an Android journaling app that helps you understand, track and face anxiety one entry at a time
+
+## Blog
+
+- [Back to Simplicity](https://kevinvalmo.github.io/blog/back-to-simplicity): why the blog is plain HTML and CSS, with no build step and no dependencies
+- [Enhanced Software Engineers](https://kevinvalmo.github.io/blog/enhanced-software-engineers): enhancement in our work, from sports to engineering, and what AI tools mean for software engineers
+- [Welcome to my blog](https://kevinvalmo.github.io/blog/my-first-post): the first post, and what building an Angular UI component library taught him
+
+## Contacts
+
+- [LinkedIn](https://www.linkedin.com/in/kevinvalmorbida/)
+- [GitHub](https://github.com/KevinValmo)

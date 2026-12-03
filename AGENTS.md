@@ -41,6 +41,7 @@ as written. Keep it that way.
 ├── feed.xml                    # Atom feed of the blog (hand-written)
 ├── sitemap.xml                 # Sitemap (hand-written), also lists the Function Injection (/function-injection/) and dbmcp (/dbmcp/) sites, each from its own repo
 ├── robots.txt
+├── llms.txt                    # For AI assistants: who Kevin is, the open source projects, the apps, the posts (hand-written)
 ├── AGENTS.md                   # This guide (not deployed)
 ├── _post-template.html         # Template for new blog posts (not deployed)
 ├── .editorconfig
@@ -91,7 +92,14 @@ as written. Keep it that way.
   other thumbnails get `loading="lazy"`.
 - **Structured data**: the home page (`ProfilePage` + `Person`) and every post
   (`BlogPosting`) carry a `<script type="application/ld+json">` block. It is data for
-  search engines, not code: no JavaScript runs anywhere on the site.
+  search engines, not code: no JavaScript runs anywhere on the site. The home page also
+  lists the open source projects (`SoftwareSourceCode`), each with the same `@id` its own
+  site uses (`/function-injection/#library`, `/dbmcp/#source`) and the `Person` as author,
+  so that the sites point at each other.
+- **A new project site** (its own repo, served under `/<project>/`) is linked from four
+  places here: the "Open source" card in `index.html`, the JSON-LD of `index.html`,
+  `sitemap.xml` and `llms.txt`. If the meta description names the projects, it too (100–160
+  characters).
 - **Routing**: GitHub Pages serves `index.html` from each directory and resolves
   extensionless URLs, so `/blog/back-to-simplicity` serves `blog/back-to-simplicity.html`.
   **Post URLs are extensionless everywhere** (internal links, `canonical`, `og:url`,
