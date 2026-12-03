@@ -39,7 +39,7 @@ as written. Keep it that way.
 ├── index.html                  # Home / About page (bio, apps, latest posts)
 ├── favicon.ico                 # Legacy favicon (browsers and crawlers request /favicon.ico)
 ├── feed.xml                    # Atom feed of the blog (hand-written)
-├── sitemap.xml                 # Sitemap (hand-written), also lists the Function Injection site (/function-injection/, its own repo)
+├── sitemap.xml                 # Sitemap (hand-written), also lists the Function Injection (/function-injection/) and dbmcp (/dbmcp/) sites, each from its own repo
 ├── robots.txt
 ├── AGENTS.md                   # This guide (not deployed)
 ├── _post-template.html         # Template for new blog posts (not deployed)
