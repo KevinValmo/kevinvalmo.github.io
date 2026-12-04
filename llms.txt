@@ -5,7 +5,7 @@
 ## Open source
 
 - [Function Injection](https://kevinvalmo.github.io/function-injection/): a .NET library where every operation is a function, registered by a source generator and as fast as an interface call ([llms.txt](https://kevinvalmo.github.io/function-injection/llms.txt))
-- [dbmcp](https://kevinvalmo.github.io/dbmcp/): an MCP server for Windows and Linux that gives an AI agent read-only access to SQL Server, PostgreSQL, SQLite and Oracle ([llms.txt](https://kevinvalmo.github.io/dbmcp/llms.txt))
+- [dbmcp](https://kevinvalmo.github.io/dbmcp/): an MCP server for Windows and Linux that gives an AI agent read-only access to SQL Server, PostgreSQL, SQLite and Oracle, and changes data only after the user confirms ([llms.txt](https://kevinvalmo.github.io/dbmcp/llms.txt))
 
 ## Apps
 

@@ -87,7 +87,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://kevinvalmo.github.io/dbmcp/#source",
             "name": "dbmcp",
-            "description": "An MCP server for Windows and Linux that gives an AI agent read-only access to SQL Server, PostgreSQL, SQLite and Oracle.",
+            "description": "An MCP server for Windows and Linux that gives an AI agent read-only access to SQL Server, PostgreSQL, SQLite and Oracle, and changes data only after the user confirms.",
             "url": "https://kevinvalmo.github.io/dbmcp/",
             "codeRepository": "https://github.com/KevinValmo/dbmcp",
             "author": { "@id": "https://kevinvalmo.github.io/#person" }
@@ -134,8 +134,8 @@
         Lately I'm building things of my own too. Function Injection is my first
         open source library: in a .NET application every operation becomes a
         function, registered by a source generator and as fast as an interface
-        call. dbmcp is an MCP server that lets an AI agent read a database
-        without being able to change it. Euthymia is an Android app to face
+        call. dbmcp is an MCP server that lets an AI agent read a database,
+        and change it only when you ask and confirm. Euthymia is an Android app to face
         anxiety one entry at a time, with an idea borrowed from the Stoics.
         You'll find all three below.
       </p>
@@ -254,7 +254,8 @@
           </div>
           <p>
             An MCP server for Windows and Linux that gives an AI agent read-only
-            access to SQL Server, PostgreSQL, SQLite and Oracle.
+            access to SQL Server, PostgreSQL, SQLite and Oracle, and changes data
+            only after you confirm.
           </p>
           <div class="app-card-footer">
             <div class="tags">
