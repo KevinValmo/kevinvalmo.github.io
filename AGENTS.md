@@ -124,9 +124,12 @@ as written. Keep it that way.
 Deployment is fully automated via `.github/workflows/build-deploy.yaml`:
 
 1. Triggered on every push to the `main` branch (or manually via `workflow_dispatch`).
-2. `AGENTS.md` and `_post-template.html` are deleted from the runner's checkout, then the
-   repository is uploaded as a GitHub Pages artifact (dotfiles excluded).
-3. The artifact is deployed to the `github-pages` environment, one deployment at a time.
+2. The `build` job deletes `AGENTS.md` and `_post-template.html` from the runner's checkout,
+   then uploads the repository as a GitHub Pages artifact (dotfiles excluded).
+3. The `deploy` job starts only once `build` has finished (`needs: build`), so the artifact
+   is already registered when it looks for it, and deploys it to the `github-pages`
+   environment, one deployment at a time. If the deploy fails, it tries once more after 30
+   seconds.
 
 `.github/workflows/check-links.yaml` checks internal and external links with lychee on
 every push and every Monday. It runs separately, so a broken link never blocks a deploy.
