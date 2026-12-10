@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#8b5e3c"/>
-  <text x="32" y="47" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#fdf8f0">K</text>
+  <clipPath id="r"><rect width="64" height="64" rx="12"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="21.333" height="64" fill="#009246"/>
+    <rect x="21.333" width="21.333" height="64" fill="#ffffff"/>
+    <rect x="42.667" width="21.333" height="64" fill="#ce2b37"/>
+  </g>
+  <g fill="#102321">
+    <polygon points="13.91,13.00 23.41,13.00 23.41,51.00 13.91,51.00"/>
+    <polygon points="21.35,43.73 47.30,13.00 35.52,13.00 14.48,37.93"/>
+    <polygon points="23.34,32.24 37.74,51.00 49.09,51.00 30.48,26.76"/>
+  </g>
 </svg>
