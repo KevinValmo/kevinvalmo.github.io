@@ -30,7 +30,6 @@ as written. Keep it that way.
 │   └── index.html              # Design system documentation, linked from the footer ("Colophon")
 ├── public/
 │   ├── style.css               # Single shared stylesheet
-│   ├── fonts/                  # Self-hosted woff2 fonts (Instrument Sans, Instrument Serif) and their OFL licences
 │   ├── *.jpg                   # Hero / thumbnail images (full and .low variants)
 │   ├── *.avif                  # AVIF copy of each hero image, served first via <picture>
 │   ├── *-icon.png, *-icon.svg  # Icons of the app and the open source projects (home page cards)
@@ -77,14 +76,8 @@ as written. Keep it that way.
   hex values in HTML or in new CSS rules (for translucent variants use `color-mix()` on a
   token; inline SVG draws with `currentColor`), and use only `--space-*` tokens for margins,
   paddings and gaps.
-- **Fonts**: Instrument Serif (headings) and Instrument Sans (text) are self-hosted as latin
-  `woff2` subsets in `public/fonts/`, declared with `@font-face` at the top of `style.css`,
-  with their SIL OFL licences beside them. Never link a font CDN. Every page preloads the two
-  upright faces (`instrument-sans.woff2`, `instrument-serif.woff2`) with
-  `<link rel="preload" as="font" type="font/woff2" crossorigin>` right before the stylesheet,
-  and the faces use `font-display: fallback`: together they keep the system font from
-  flashing when moving between pages. The preload `href` must resolve to the same URL the
-  CSS asks for, and `crossorigin` is required, or the font is downloaded twice.
+- **Fonts**: system fonts only: Georgia for the headings, the system's own sans for the
+  text (`--font-display`, `--font-sans`). No font files, no `@font-face`, no font CDN.
 - **Header and footer**: every page starts with one header row: the site name (linking to
   `/`) on the left, the main nav pills (Blog, About) on the right. It scrolls with the page.
   Every page ends with the dark footer: the credits and the text links Colophon (`/design/`),
@@ -157,7 +150,7 @@ HTML/CSS conventions observed across the codebase:
   `meta description`, `link rel="canonical"`, `og:type`, `og:site_name`, `og:title`,
   `og:description`, `og:image` with `og:image:width`, `og:image:height` and
   `og:image:alt`, `og:url`, `twitter:card`, the favicon links, the feed
-  `link rel="alternate"` and the two font preloads. **`og:image`, `og:url` and `canonical` must be absolute URLs**
+  `link rel="alternate"`. **`og:image`, `og:url` and `canonical` must be absolute URLs**
   (`https://kevinvalmo.github.io/...`): social networks do not resolve relative paths.
 - `meta description` and `og:description` are **100–160 characters**: LinkedIn's Post
   Inspector warns below 100, Google truncates snippets above ~160.
