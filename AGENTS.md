@@ -32,6 +32,7 @@ as written. Keep it that way.
 │   ├── style.css               # Single shared stylesheet
 │   ├── *.jpg                   # Hero / thumbnail images (full and .low variants)
 │   ├── *.avif                  # AVIF copy of each hero image, served first via <picture>
+│   ├── social-card.jpg         # og:image of the home page (1200×630, for link previews)
 │   ├── *-icon.png, *-icon.svg  # Icons of the app and the open source projects (home page cards)
 │   ├── favicon.svg             # Favicon (modern browsers)
 │   └── apple-touch-icon.png    # 180×180 icon for iOS home screens
@@ -96,6 +97,9 @@ as written. Keep it that way.
   `blog/index.html` the first two post cards (the first row of the grid, visible without
   scrolling) load eagerly; the other thumbnails, and all three on the home page, get
   `loading="lazy"`. The home page opens with `rifugio-campogrosso` as its hero photo.
+  Its `og:image` is `social-card.jpg` instead (1200×630, the size LinkedIn and the other
+  networks show without cropping): the same photo with the name and the eyebrow over it,
+  as on the page.
 - **Structured data**: the home page (`ProfilePage` + `Person`) and every post
   (`BlogPosting`) carry a `<script type="application/ld+json">` block. It is data for
   search engines, not code: no JavaScript runs anywhere on the site. The home page also
