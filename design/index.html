@@ -5,12 +5,12 @@
   <title>Design System — Kevin Valmorbida</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Kevin Valmorbida">
-  <meta name="description" content="The visual language of kevinvalmo.github.io — a sepia typographic system inspired by letterpress newspapers and ink-on-parchment printing.">
+  <meta name="description" content="The visual language of kevinvalmo.github.io: snow paper, pine ink and a trail-marker red, Instrument Serif over Instrument Sans, in plain HTML and CSS.">
   <link rel="canonical" href="https://kevinvalmo.github.io/design/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kevin Valmorbida">
-  <meta property="og:title" content="Design System — Sepia Typographic Style">
-  <meta property="og:description" content="The visual language of kevinvalmo.github.io — a sepia typographic system inspired by letterpress newspapers and ink-on-parchment printing.">
+  <meta property="og:title" content="Design System — Sentiero">
+  <meta property="og:description" content="The visual language of kevinvalmo.github.io: snow paper, pine ink and a trail-marker red, Instrument Serif over Instrument Sans, in plain HTML and CSS.">
   <meta property="og:image" content="https://kevinvalmo.github.io/public/limone-garda.jpg">
   <meta property="og:image:width" content="1080">
   <meta property="og:image:height" content="540">
@@ -30,19 +30,19 @@
       <a class="masthead-title" href="/">Kevin Valmorbida</a>
     </div>
     <nav aria-label="Main">
-      <a href="/blog/">Blog <span aria-hidden="true">📖</span></a>
-      <a href="/">About <span aria-hidden="true">🧑‍🦰</span></a>
+      <a href="/blog/">Blog</a>
+      <a href="/">About</a>
     </nav>
   </header>
 
   <!-- Content -->
   <main class="container">
-    <h1>Design System <span aria-hidden="true">🖋️</span></h1>
+    <h1>Design System</h1>
 
     <p class="ds-intro">
-      A sepia typographic system inspired by letterpress newspapers and ink-on-parchment printing.
-      Every visual decision is rooted in warmth, legibility, and the quiet authority of the printed page.
-      No framework. No build tool. No external dependency — pure HTML and CSS, served as-is.
+      Sentiero: snow paper, pine ink and the red of a trail marker, drawn from the mountain
+      paths in the photos of this site. A serif display face over a sans text face.
+      No framework, no build tool, no external dependency: plain HTML and CSS, served as-is.
     </p>
 
     <!-- ── Color Palette ───────────────────────────────────── -->
@@ -58,18 +58,18 @@
     <div class="ds-swatch-grid">
 
       <div class="ds-swatch">
-        <div class="ds-swatch-color" style="background: var(--color-paper)"></div>
+        <div class="ds-swatch-color" style="background: var(--color-snow)"></div>
         <div class="ds-swatch-info">
-          <span class="ds-swatch-name">--color-paper</span>
-          <span class="ds-swatch-hex">#fdf8f0</span>
+          <span class="ds-swatch-name">--color-snow</span>
+          <span class="ds-swatch-hex">#f6f5f1</span>
         </div>
       </div>
 
       <div class="ds-swatch">
-        <div class="ds-swatch-color" style="background: var(--color-parchment)"></div>
+        <div class="ds-swatch-color" style="background: var(--color-surface)"></div>
         <div class="ds-swatch-info">
-          <span class="ds-swatch-name">--color-parchment</span>
-          <span class="ds-swatch-hex">#ede5d0</span>
+          <span class="ds-swatch-name">--color-surface</span>
+          <span class="ds-swatch-hex">#ffffff</span>
         </div>
       </div>
 
@@ -77,7 +77,7 @@
         <div class="ds-swatch-color" style="background: var(--color-inset)"></div>
         <div class="ds-swatch-info">
           <span class="ds-swatch-name">--color-inset</span>
-          <span class="ds-swatch-hex">#f2ead8</span>
+          <span class="ds-swatch-hex">#eceee9</span>
         </div>
       </div>
 
@@ -85,7 +85,7 @@
         <div class="ds-swatch-color" style="background: var(--color-rule)"></div>
         <div class="ds-swatch-info">
           <span class="ds-swatch-name">--color-rule</span>
-          <span class="ds-swatch-hex">#c8b99a</span>
+          <span class="ds-swatch-hex">#e2e5df</span>
         </div>
       </div>
 
@@ -93,7 +93,7 @@
         <div class="ds-swatch-color" style="background: var(--color-rule-strong)"></div>
         <div class="ds-swatch-info">
           <span class="ds-swatch-name">--color-rule-strong</span>
-          <span class="ds-swatch-hex">#9e8668</span>
+          <span class="ds-swatch-hex">#c9d0c9</span>
         </div>
       </div>
 
@@ -101,7 +101,15 @@
         <div class="ds-swatch-color" style="background: var(--color-ink)"></div>
         <div class="ds-swatch-info">
           <span class="ds-swatch-name">--color-ink</span>
-          <span class="ds-swatch-hex">#231608</span>
+          <span class="ds-swatch-hex">#102321</span>
+        </div>
+      </div>
+
+      <div class="ds-swatch">
+        <div class="ds-swatch-color" style="background: var(--color-ink-soft)"></div>
+        <div class="ds-swatch-info">
+          <span class="ds-swatch-name">--color-ink-soft</span>
+          <span class="ds-swatch-hex">#33433f</span>
         </div>
       </div>
 
@@ -109,31 +117,23 @@
         <div class="ds-swatch-color" style="background: var(--color-ink-muted)"></div>
         <div class="ds-swatch-info">
           <span class="ds-swatch-name">--color-ink-muted</span>
-          <span class="ds-swatch-hex">#7a6245</span>
+          <span class="ds-swatch-hex">#4e5d5a</span>
         </div>
       </div>
 
       <div class="ds-swatch">
-        <div class="ds-swatch-color" style="background: var(--color-ink-faint)"></div>
+        <div class="ds-swatch-color" style="background: var(--color-marker)"></div>
         <div class="ds-swatch-info">
-          <span class="ds-swatch-name">--color-ink-faint</span>
-          <span class="ds-swatch-hex">#b39876</span>
+          <span class="ds-swatch-name">--color-marker</span>
+          <span class="ds-swatch-hex">#c8372d</span>
         </div>
       </div>
 
       <div class="ds-swatch">
-        <div class="ds-swatch-color" style="background: var(--color-accent)"></div>
+        <div class="ds-swatch-color" style="background: var(--color-marker-dark)"></div>
         <div class="ds-swatch-info">
-          <span class="ds-swatch-name">--color-accent</span>
-          <span class="ds-swatch-hex">#8b5e3c</span>
-        </div>
-      </div>
-
-      <div class="ds-swatch">
-        <div class="ds-swatch-color" style="background: var(--color-accent-dark)"></div>
-        <div class="ds-swatch-info">
-          <span class="ds-swatch-name">--color-accent-dark</span>
-          <span class="ds-swatch-hex">#5c3a1e</span>
+          <span class="ds-swatch-name">--color-marker-dark</span>
+          <span class="ds-swatch-hex">#a8322a</span>
         </div>
       </div>
 
@@ -141,7 +141,7 @@
         <div class="ds-swatch-color" style="background: var(--color-visited)"></div>
         <div class="ds-swatch-info">
           <span class="ds-swatch-name">--color-visited</span>
-          <span class="ds-swatch-hex">#6b4e31</span>
+          <span class="ds-swatch-hex">#3b5550</span>
         </div>
       </div>
 
@@ -149,7 +149,47 @@
         <div class="ds-swatch-color" style="background: var(--color-highlight)"></div>
         <div class="ds-swatch-info">
           <span class="ds-swatch-name">--color-highlight</span>
-          <span class="ds-swatch-hex">#f3e9c6</span>
+          <span class="ds-swatch-hex">#e8efec</span>
+        </div>
+      </div>
+
+      <div class="ds-swatch">
+        <div class="ds-swatch-color" style="background: var(--color-band)"></div>
+        <div class="ds-swatch-info">
+          <span class="ds-swatch-name">--color-band</span>
+          <span class="ds-swatch-hex">#102321</span>
+        </div>
+      </div>
+
+      <div class="ds-swatch">
+        <div class="ds-swatch-color" style="background: var(--color-band-deep)"></div>
+        <div class="ds-swatch-info">
+          <span class="ds-swatch-name">--color-band-deep</span>
+          <span class="ds-swatch-hex">#0b1918</span>
+        </div>
+      </div>
+
+      <div class="ds-swatch">
+        <div class="ds-swatch-color" style="background: var(--color-band-ink)"></div>
+        <div class="ds-swatch-info">
+          <span class="ds-swatch-name">--color-band-ink</span>
+          <span class="ds-swatch-hex">#f6f5f1</span>
+        </div>
+      </div>
+
+      <div class="ds-swatch">
+        <div class="ds-swatch-color" style="background: var(--color-band-muted)"></div>
+        <div class="ds-swatch-info">
+          <span class="ds-swatch-name">--color-band-muted</span>
+          <span class="ds-swatch-hex">#b9c4c0</span>
+        </div>
+      </div>
+
+      <div class="ds-swatch">
+        <div class="ds-swatch-color" style="background: var(--color-band-line)"></div>
+        <div class="ds-swatch-info">
+          <span class="ds-swatch-name">--color-band-line</span>
+          <span class="ds-swatch-hex">#2c4744</span>
         </div>
       </div>
 
@@ -165,25 +205,32 @@
         </tr>
       </thead>
       <tbody>
-        <tr><td><code>--bg</code></td><td><code>--color-paper</code></td><td>Page background</td></tr>
-        <tr><td><code>--bg-nav</code></td><td><code>--color-parchment</code></td><td>Header &amp; footer</td></tr>
-        <tr><td><code>--bg-inset</code></td><td><code>--color-inset</code></td><td>Cards, specimens, blockquotes</td></tr>
-        <tr><td><code>--border</code></td><td><code>--color-rule</code></td><td>All borders &amp; dividers</td></tr>
-        <tr><td><code>--text</code></td><td><code>--color-ink</code></td><td>Primary text</td></tr>
-        <tr><td><code>--text-muted</code></td><td><code>--color-ink-muted</code></td><td>Secondary / metadata text</td></tr>
-        <tr><td><code>--accent</code></td><td><code>--color-accent</code></td><td>Links, h2 rule, left borders</td></tr>
-        <tr><td><code>--accent-h</code></td><td><code>--color-accent-dark</code></td><td>Link hover state</td></tr>
+        <tr><td><code>--bg</code></td><td><code>--color-snow</code></td><td>Page background</td></tr>
+        <tr><td><code>--bg-card</code></td><td><code>--color-surface</code></td><td>Project cards, specimens</td></tr>
+        <tr><td><code>--bg-inset</code></td><td><code>--color-inset</code></td><td>Code, nav hover, empty thumbnails</td></tr>
+        <tr><td><code>--border</code></td><td><code>--color-rule</code></td><td>Card borders &amp; dividers</td></tr>
+        <tr><td><code>--border-strong</code></td><td><code>--color-rule-strong</code></td><td>Tags, link underlines, table heads</td></tr>
+        <tr><td><code>--text</code></td><td><code>--color-ink</code></td><td>Primary text &amp; links</td></tr>
+        <tr><td><code>--text-soft</code></td><td><code>--color-ink-soft</code></td><td>Card descriptions</td></tr>
+        <tr><td><code>--text-muted</code></td><td><code>--color-ink-muted</code></td><td>Dates, labels, metadata</td></tr>
+        <tr><td><code>--accent</code></td><td><code>--color-marker</code></td><td>The <code>##</code> markers, focus rings, blockquote rule</td></tr>
+        <tr><td><code>--accent-h</code></td><td><code>--color-marker-dark</code></td><td>Link hover state</td></tr>
         <tr><td><code>--visited</code></td><td><code>--color-visited</code></td><td>Visited links</td></tr>
       </tbody>
     </table>
+    <p>
+      The <code>--color-band-*</code> tokens have no alias: they paint the dark band of the home
+      page and the footer, which stay dark in both schemes, and the captions laid over photos.
+    </p>
 
     <h3>Dark scheme</h3>
     <p>
       When the reader's system asks for a dark theme (<code>prefers-color-scheme: dark</code>),
-      the same raw tokens are remapped to a "lamp-lit parchment" palette, so components need no
+      the same raw tokens are remapped to a "night on the trail" palette, so components need no
       changes. The swatches above always show the active scheme; the hex values refer to the light
       one. Print always uses the light palette.
     </p>
+    <div class="table-scroll">
     <table>
       <thead>
         <tr>
@@ -193,54 +240,61 @@
         </tr>
       </thead>
       <tbody>
-        <tr><td><code>--color-paper</code></td><td>#fdf8f0</td><td>#1c1610</td></tr>
-        <tr><td><code>--color-parchment</code></td><td>#ede5d0</td><td>#2a2118</td></tr>
-        <tr><td><code>--color-inset</code></td><td>#f2ead8</td><td>#241c15</td></tr>
-        <tr><td><code>--color-rule</code></td><td>#c8b99a</td><td>#4a3c2c</td></tr>
-        <tr><td><code>--color-rule-strong</code></td><td>#9e8668</td><td>#6b5743</td></tr>
-        <tr><td><code>--color-ink</code></td><td>#231608</td><td>#efe6d4</td></tr>
-        <tr><td><code>--color-ink-muted</code></td><td>#7a6245</td><td>#bcaa8f</td></tr>
-        <tr><td><code>--color-ink-faint</code></td><td>#b39876</td><td>#8a785f</td></tr>
-        <tr><td><code>--color-accent</code></td><td>#8b5e3c</td><td>#d8a878</td></tr>
-        <tr><td><code>--color-accent-dark</code></td><td>#5c3a1e</td><td>#f0c99d</td></tr>
-        <tr><td><code>--color-visited</code></td><td>#6b4e31</td><td>#c49f7b</td></tr>
-        <tr><td><code>--color-highlight</code></td><td>#f3e9c6</td><td>#3b2f1f</td></tr>
+        <tr><td><code>--color-snow</code></td><td>#f6f5f1</td><td>#0e1716</td></tr>
+        <tr><td><code>--color-surface</code></td><td>#ffffff</td><td>#142120</td></tr>
+        <tr><td><code>--color-inset</code></td><td>#eceee9</td><td>#1a2928</td></tr>
+        <tr><td><code>--color-rule</code></td><td>#e2e5df</td><td>#243633</td></tr>
+        <tr><td><code>--color-rule-strong</code></td><td>#c9d0c9</td><td>#3a524d</td></tr>
+        <tr><td><code>--color-ink</code></td><td>#102321</td><td>#e8eeeb</td></tr>
+        <tr><td><code>--color-ink-soft</code></td><td>#33433f</td><td>#c5d0cc</td></tr>
+        <tr><td><code>--color-ink-muted</code></td><td>#4e5d5a</td><td>#9fb0ab</td></tr>
+        <tr><td><code>--color-marker</code></td><td>#c8372d</td><td>#ef7a6e</td></tr>
+        <tr><td><code>--color-marker-dark</code></td><td>#a8322a</td><td>#f6a197</td></tr>
+        <tr><td><code>--color-visited</code></td><td>#3b5550</td><td>#b8c8c3</td></tr>
+        <tr><td><code>--color-highlight</code></td><td>#e8efec</td><td>#1a2b29</td></tr>
+        <tr><td><code>--color-band</code></td><td>#102321</td><td>#12302c</td></tr>
+        <tr><td><code>--color-band-deep</code></td><td>#0b1918</td><td>#081110</td></tr>
+        <tr><td><code>--color-band-ink</code></td><td>#f6f5f1</td><td>#eef3f0</td></tr>
+        <tr><td><code>--color-band-muted</code></td><td>#b9c4c0</td><td>#a9bab5</td></tr>
+        <tr><td><code>--color-band-line</code></td><td>#2c4744</td><td>#24504a</td></tr>
       </tbody>
     </table>
+    </div>
 
     <!-- ── Typefaces ───────────────────────────────────────── -->
     <h2>Typefaces</h2>
     <p>
-      Three font families are defined as tokens. All are system fonts — no external CDN link
-      is used anywhere on the site. Georgia and Palatino carry the editorial weight of the
-      printed page; Optima provides a clean optical contrast for labels and navigation;
-      Courier New grounds the monospaced layer in classic typewriter aesthetics.
+      Two families carry the site, both by Instrument and released under the SIL Open Font
+      License. They are served from <code>public/fonts/</code> as latin <code>woff2</code>
+      subsets, with their licences beside them: no font CDN. Instrument Serif sets every heading
+      and the large statements; Instrument Sans, a variable font from 400 to 700, sets the text,
+      the labels and the navigation. Code uses the system's monospaced font.
     </p>
 
     <div class="ds-specimen">
-      <span class="ds-specimen-label">--font-serif &nbsp;· &nbsp;Primary — headings &amp; body copy</span>
-      <p style="font-family: var(--font-serif); font-size: var(--text-2xl); margin: 0 0 var(--space-3); line-height: var(--leading-snug);">Georgia, Palatino, Book Antiqua</p>
-      <p style="font-family: var(--font-serif); margin: 0; color: var(--text-muted);">The quick brown fox jumps over the lazy dog. 0123456789 — &amp; " ' ; : ! ?</p>
+      <span class="ds-specimen-label">--font-display &nbsp;· &nbsp;Headings, lede, statements</span>
+      <p style="font-family: var(--font-display); font-size: var(--text-4xl); margin: 0 0 var(--space-3); line-height: var(--leading-tight);">Instrument Serif <em>&amp; italic</em></p>
+      <p style="font-family: var(--font-display); font-size: var(--text-xl); margin: 0; color: var(--text-muted);">The quick brown fox jumps over the lazy dog. 0123456789</p>
     </div>
 
     <div class="ds-specimen">
-      <span class="ds-specimen-label">--font-sans &nbsp;· &nbsp;Secondary — labels, navigation, metadata</span>
-      <p style="font-family: var(--font-sans); font-size: var(--text-2xl); margin: 0 0 var(--space-3); line-height: var(--leading-snug);">Optima, Candara, Calibri</p>
+      <span class="ds-specimen-label">--font-sans &nbsp;· &nbsp;Body copy, labels, navigation</span>
+      <p style="font-family: var(--font-sans); font-size: var(--text-2xl); margin: 0 0 var(--space-3); line-height: var(--leading-snug);">Instrument Sans <strong>600</strong> <em>italic</em></p>
       <p style="font-family: var(--font-sans); margin: 0; color: var(--text-muted);">The quick brown fox jumps over the lazy dog. 0123456789 — &amp; " ' ; : ! ?</p>
     </div>
 
     <div class="ds-specimen">
-      <span class="ds-specimen-label">--font-mono &nbsp;· &nbsp;Tertiary — code &amp; token references</span>
-      <p style="font-family: var(--font-mono); font-size: var(--text-xl); margin: 0 0 var(--space-3); line-height: var(--leading-snug);">Courier New, Courier</p>
-      <p style="font-family: var(--font-mono); margin: 0; color: var(--text-muted);">const answer = 42; /* monospaced, timeless */</p>
+      <span class="ds-specimen-label">--font-mono &nbsp;· &nbsp;Code &amp; token references</span>
+      <p style="font-family: var(--font-mono); font-size: var(--text-lg); margin: 0 0 var(--space-3); line-height: var(--leading-snug);">ui-monospace, Cascadia Code, Consolas</p>
+      <p style="font-family: var(--font-mono); margin: 0; color: var(--text-muted);">const answer = 42; /* the system's own */</p>
     </div>
 
     <!-- ── Type Scale ──────────────────────────────────────── -->
     <h2>Type Scale</h2>
     <p>
-      Sizes follow a classical editorial progression expressed in <code>rem</code> units.
-      The base size is set slightly above 1rem for improved screen readability of the serif face.
-      Tables that may be wider than a phone screen, like this one, sit in a
+      Fixed sizes in <code>rem</code> for text and cards; four fluid sizes, written with
+      <code>clamp()</code>, for the page titles and the large type of the home page. The reading
+      size is 1.125 rem. Tables that may be wider than a phone screen, like this one, sit in a
       <code>.table-scroll</code> wrapper that scrolls horizontally.
     </p>
 
@@ -256,48 +310,68 @@
       <tbody>
         <tr>
           <td><code>--text-xs</code></td>
-          <td>0.75 rem</td>
-          <td style="font-size: var(--text-xs);">Caption, labels, tags</td>
+          <td>0.8125 rem</td>
+          <td style="font-size: var(--text-xs);">Captions, table heads, project kinds</td>
         </tr>
         <tr>
           <td><code>--text-sm</code></td>
           <td>0.875 rem</td>
-          <td style="font-size: var(--text-sm);">Secondary text, card excerpts</td>
+          <td style="font-size: var(--text-sm);">Tags, nav pills, footer, section titles</td>
+        </tr>
+        <tr>
+          <td><code>--text-md</code></td>
+          <td>1 rem</td>
+          <td style="font-size: var(--text-md);">Card descriptions, buttons</td>
         </tr>
         <tr>
           <td><code>--text-base</code></td>
-          <td>1.0625 rem</td>
+          <td>1.125 rem</td>
           <td style="font-size: var(--text-base);">Body copy — the reading size</td>
         </tr>
         <tr>
           <td><code>--text-lg</code></td>
-          <td>1.1875 rem</td>
-          <td style="font-size: var(--text-lg);">Lead paragraph &amp; blockquotes</td>
+          <td>1.25 rem</td>
+          <td style="font-size: var(--text-lg);">h4</td>
         </tr>
         <tr>
           <td><code>--text-xl</code></td>
-          <td>1.375 rem</td>
-          <td style="font-size: var(--text-xl);">Section intro, h3</td>
+          <td>1.5 rem</td>
+          <td style="font-size: var(--text-xl);">Large text</td>
         </tr>
         <tr>
           <td><code>--text-2xl</code></td>
-          <td>1.625 rem</td>
-          <td style="font-size: var(--text-2xl);">h2 heading, masthead</td>
+          <td>1.875 rem</td>
+          <td style="font-size: var(--text-2xl); font-family: var(--font-display);">h3, post card titles, blockquotes</td>
         </tr>
         <tr>
           <td><code>--text-3xl</code></td>
-          <td>2 rem</td>
-          <td style="font-size: var(--text-3xl);">Large display</td>
+          <td>2.125 rem</td>
+          <td style="font-size: var(--text-3xl); font-family: var(--font-display);">h2, project titles</td>
         </tr>
         <tr>
           <td><code>--text-4xl</code></td>
-          <td>2.5 rem</td>
-          <td style="font-size: var(--text-4xl);">h1 page title</td>
+          <td>3 rem</td>
+          <td style="font-size: var(--text-4xl); font-family: var(--font-display);">Large display</td>
         </tr>
         <tr>
           <td><code>--text-5xl</code></td>
-          <td>3.25 rem</td>
-          <td style="font-size: var(--text-5xl);">Extra-large display</td>
+          <td>2.75 → 4 rem</td>
+          <td style="font-size: var(--text-5xl); font-family: var(--font-display);">h1 page title</td>
+        </tr>
+        <tr>
+          <td><code>--text-lede</code></td>
+          <td>1.625 → 2.125 rem</td>
+          <td style="font-size: var(--text-lede); font-family: var(--font-display);">Home lede</td>
+        </tr>
+        <tr>
+          <td><code>--text-statement</code></td>
+          <td>2.125 → 3.5 rem</td>
+          <td style="font-size: var(--text-statement); font-family: var(--font-display);">Band statement</td>
+        </tr>
+        <tr>
+          <td><code>--text-display</code></td>
+          <td>3.75 → 8 rem</td>
+          <td style="font-size: var(--text-4xl); font-family: var(--font-display);">The name on the home page</td>
         </tr>
       </tbody>
     </table>
@@ -306,11 +380,12 @@
     <!-- ── Headings ────────────────────────────────────────── -->
     <h2>Headings</h2>
     <p>
-      All headings use <code>--font-serif</code> in bold weight. The <code>h1</code> carries
-      a 2 px bottom border in <code>--border</code>. The <code>h2</code> generates a short
-      accent underline via a CSS <code>::after</code> pseudo-element — a quiet nod to the
-      column rules of a broadsheet newspaper. <code>h4</code> drops to italic normal weight
-      for use as a pull subtitle.
+      Headings use <code>--font-display</code> at its only weight, 400; <code>h4</code> switches
+      to the sans in italic. Section headings open with <code>##</code> in <code>--accent</code>,
+      as in a markdown file: inside <code>.container</code> every <code>h2</code> gets it (except
+      post card titles), and so does <code>.section-title</code>, the small uppercase label of the
+      home sections. The marker is generated with an empty alternative text, so screen readers do
+      not read it.
     </p>
 
     <div class="ds-specimen">
@@ -318,7 +393,8 @@
       <h1 style="margin-bottom: var(--space-6);">Heading One — Page Title</h1>
       <h2 style="margin-bottom: var(--space-6);">Heading Two — Section Title</h2>
       <h3 style="margin-bottom: var(--space-4);">Heading Three — Sub-section</h3>
-      <h4 style="margin-bottom: 0;">Heading Four — Italic subtitle or aside</h4>
+      <h4 style="margin-bottom: var(--space-6);">Heading Four — Italic subtitle or aside</h4>
+      <p class="section-title" style="margin: 0;">Section title — home</p>
     </div>
 
     <!-- ── Prose Elements ─────────────────────────────────── -->
@@ -343,11 +419,10 @@
     <div class="ds-specimen">
       <span class="ds-specimen-label">Inline code &amp; preformatted block</span>
       <p>Use the <code>--font-mono</code> token for all monospaced text. Wrap short snippets in
-      <code>&lt;code&gt;</code>; use <code>&lt;pre&gt;&lt;code&gt;</code> for multi-line blocks.
-      The left accent border is <code>--accent</code>.</p>
+      <code>&lt;code&gt;</code>; use <code>&lt;pre&gt;&lt;code&gt;</code> for multi-line blocks.</p>
 <pre><code>:root {
-  --color-accent: #8b5e3c;
-  --font-serif:   Georgia, "Palatino Linotype", serif;
+  --color-marker: #c8372d;
+  --font-display: "Instrument Serif", Georgia, serif;
   --space-4:      1rem;
 }</code></pre>
     </div>
@@ -355,7 +430,8 @@
     <div class="ds-specimen">
       <span class="ds-specimen-label">Links — default &amp; hover state</span>
       <p style="margin: 0;">
-        A default link: <a href="#">Back to Simplicity</a> &nbsp;·&nbsp;
+        Links keep the ink colour with a light underline, and turn red on hover:
+        <a href="#">Back to Simplicity</a> &nbsp;·&nbsp;
         A bold link: <a href="#"><strong>Enhanced Software Engineers</strong></a> &nbsp;·&nbsp;
         Muted inline reference: <a href="#" style="color: var(--visited);">previously visited</a>
       </p>
@@ -366,8 +442,8 @@
       <div class="grid-2" style="gap: var(--space-6);">
         <ul style="margin: 0;">
           <li>Plain HTML and CSS only</li>
-          <li>Georgia serif body text</li>
-          <li>Sepia ink-on-paper palette</li>
+          <li>Instrument Sans body text</li>
+          <li>Snow, pine and trail-marker red</li>
           <li>No build step required</li>
         </ul>
         <ol style="margin: 0;">
@@ -382,14 +458,12 @@
     <!-- ── Divider ─────────────────────────────────────────── -->
     <h2>Divider</h2>
     <p>
-      The <code>&lt;hr&gt;</code> element renders as an ornamental typographic rule. Its
-      default border is suppressed and replaced by a <code>::before</code> glyph composed
-      of em-dashes and a four-pointed star (U+2726), echoing the decorative rules found
-      in 19th-century newspaper columns.
+      The <code>&lt;hr&gt;</code> element is a single hairline in <code>--border</code>, with
+      generous space above and below.
     </p>
 
     <div class="ds-specimen">
-      <span class="ds-specimen-label">Ornamental rule — &lt;hr&gt;</span>
+      <span class="ds-specimen-label">Rule — &lt;hr&gt;</span>
       <hr style="margin: var(--space-6) 0;">
     </div>
 
@@ -397,11 +471,12 @@
     <h2>Spacing</h2>
     <p>
       All layout spacing uses the <code>--space-*</code> scale. Never use arbitrary pixel
-      or raw <code>rem</code> values. Note: <code>--space-7</code>, <code>--space-9</code>,
-      and <code>--space-11</code> are intentionally absent — the scale jumps at specific
-      points to maintain a coherent rhythm.
+      or raw <code>rem</code> values. The scale jumps at specific points to keep a coherent
+      rhythm; two fluid steps set the side margins, so the page breathes on a wide screen and
+      stays tight on a phone.
     </p>
 
+    <div class="table-scroll">
     <table>
       <thead>
         <tr>
@@ -411,28 +486,32 @@
         </tr>
       </thead>
       <tbody>
-        <tr><td><code>--space-1</code></td><td>0.25 rem &nbsp;(4 px)</td><td>Tag gap, tight inline spacing</td></tr>
-        <tr><td><code>--space-2</code></td><td>0.5 rem &nbsp;(8 px)</td><td>Icon gap, compact padding</td></tr>
-        <tr><td><code>--space-3</code></td><td>0.75 rem &nbsp;(12 px)</td><td>Small padding, footer gaps</td></tr>
-        <tr><td><code>--space-4</code></td><td>1 rem &nbsp;(16 px)</td><td>Card padding, list indent</td></tr>
-        <tr><td><code>--space-5</code></td><td>1.25 rem &nbsp;(20 px)</td><td>Paragraph margin-bottom</td></tr>
-        <tr><td><code>--space-6</code></td><td>1.5 rem &nbsp;(24 px)</td><td>Section padding, hero margin</td></tr>
+        <tr><td><code>--space-1</code></td><td>0.25 rem &nbsp;(4 px)</td><td>Tag padding, tight inline spacing</td></tr>
+        <tr><td><code>--space-2</code></td><td>0.5 rem &nbsp;(8 px)</td><td>Tag gap, nav gap</td></tr>
+        <tr><td><code>--space-3</code></td><td>0.75 rem &nbsp;(12 px)</td><td>Card gaps, photo margin</td></tr>
+        <tr><td><code>--space-4</code></td><td>1 rem &nbsp;(16 px)</td><td>Nav pill padding, list indent</td></tr>
+        <tr><td><code>--space-5</code></td><td>1.25 rem &nbsp;(20 px)</td><td>Paragraph margin-bottom, grid gaps</td></tr>
+        <tr><td><code>--space-6</code></td><td>1.5 rem &nbsp;(24 px)</td><td>Card padding, section title margin</td></tr>
         <tr><td><code>--space-8</code></td><td>2 rem &nbsp;(32 px)</td><td>Container margin, heading margin-top</td></tr>
-        <tr><td><code>--space-10</code></td><td>2.5 rem &nbsp;(40 px)</td><td>HR margin, h2 margin-top</td></tr>
-        <tr><td><code>--space-12</code></td><td>3 rem &nbsp;(48 px)</td><td>Footer margin-top</td></tr>
-        <tr><td><code>--space-16</code></td><td>4 rem &nbsp;(64 px)</td><td>Large section separators</td></tr>
+        <tr><td><code>--space-10</code></td><td>2.5 rem &nbsp;(40 px)</td><td>HR margin, intro card padding</td></tr>
+        <tr><td><code>--space-12</code></td><td>3 rem &nbsp;(48 px)</td><td>h2 margin-top</td></tr>
+        <tr><td><code>--space-16</code></td><td>4 rem &nbsp;(64 px)</td><td>Container margin-bottom, wide gaps</td></tr>
+        <tr><td><code>--space-20</code></td><td>5 rem &nbsp;(80 px)</td><td>Between home sections</td></tr>
+        <tr><td><code>--space-24</code></td><td>6 rem &nbsp;(96 px)</td><td>Contact band padding</td></tr>
+        <tr><td><code>--space-gutter</code></td><td>1.25 → 3 rem</td><td>Side margin of header, home and footer</td></tr>
+        <tr><td><code>--space-inset</code></td><td>0 → 3 rem</td><td>Extra inset of the home sections</td></tr>
       </tbody>
     </table>
+    </div>
 
     <!-- ── Layout ──────────────────────────────────────────── -->
     <h2>Layout</h2>
     <p>
-      Two tokens set the page frame. The content column is capped at <code>--container-width</code>,
-      which keeps body text around 75 characters per line; the footer row shares the same box,
-      so its text lines up with the content.
-      <code>--masthead-height</code> fixes the height of the masthead row and doubles as the
-      header's negative sticky offset. The body is a flex column, so on short pages the footer
-      still sits at the bottom of the window.
+      The reading column is capped at <code>--container-width</code>, which keeps body text
+      around 70 characters per line. Header, home and footer share the wider
+      <code>--container-wide</code> box, so their edges line up; the home photo is wider still.
+      The body is a flex column, so on short pages the footer still sits at the bottom of the
+      window.
     </p>
 
     <table>
@@ -444,8 +523,10 @@
         </tr>
       </thead>
       <tbody>
-        <tr><td><code>--container-width</code></td><td>42 rem</td><td>Content column, footer row</td></tr>
-        <tr><td><code>--masthead-height</code></td><td>3.5 rem</td><td>Masthead row, header sticky offset</td></tr>
+        <tr><td><code>--container-width</code></td><td>42 rem</td><td>Posts, blog listing, this page</td></tr>
+        <tr><td><code>--container-wide</code></td><td>75 rem</td><td>Header, home, contact band, footer</td></tr>
+        <tr><td><code>--container-hero</code></td><td>85 rem</td><td>Home photo</td></tr>
+        <tr><td><code>--hero-height</code></td><td>18 → 36 rem</td><td>Home photo height</td></tr>
       </tbody>
     </table>
 
@@ -454,8 +535,10 @@
 
     <h3>Tags</h3>
     <p>
-      Tags are small uppercase sans-serif labels with a sepia border and inset background.
-      Used to categorise blog posts. Class: <code>.tag</code> inside <code>.tags</code>.
+      Outlined pills in <code>--border-strong</code>, in the sans at <code>--text-sm</code>
+      (<code>--text-xs</code> on post cards). Used for the tech stack on the home page and to
+      categorise blog posts. Class: <code>.tag</code> inside <code>.tags</code>, on
+      <code>&lt;span&gt;</code>s or on the <code>&lt;li&gt;</code>s of a list.
     </p>
     <div class="ds-specimen">
       <span class="ds-specimen-label">Tag examples</span>
@@ -464,7 +547,6 @@
         <span class="tag">css</span>
         <span class="tag">typography</span>
         <span class="tag">design-system</span>
-        <span class="tag">sepia</span>
         <span class="tag">no-build</span>
         <span class="tag">software-engineering</span>
       </div>
@@ -472,20 +554,20 @@
 
     <h3>Post Card</h3>
     <p>
-      Used in the blog listing (<code>/blog/</code>). Displayed in a two-column grid above
-      36 rem. Each card is an <code>&lt;article&gt;</code> with a 16:9 thumbnail, title, date,
-      italic excerpt, and tags. Only the title is a link, so screen readers announce just the
-      title; the link's <code>::after</code> covers the whole card, which stays clickable
-      everywhere and draws the focus ring along its edge. On hover or focus the card lifts 2 px
-      and the thumbnail zooms subtly. Thumbnails in the first row load eagerly, the rest lazily.
+      Used in the blog listing and in "From the blog" on the home page, in a grid of 17.5 rem
+      columns. Each card is an <code>&lt;article&gt;</code> with a 16:9 thumbnail in rounded
+      corners, the date above the title, the excerpt and, in the listing, the tags. No frame: the
+      photo carries the card. Only the title is a link, so screen readers announce just the title;
+      the link's <code>::after</code> covers the whole card, which stays clickable everywhere and
+      draws the focus ring around it. On hover the thumbnail zooms subtly and the title is
+      underlined in red. In the listing the first row loads eagerly, the rest lazily; on the home
+      page all three load lazily.
     </p>
     <div class="ds-specimen">
       <span class="ds-specimen-label">Post card — live example</span>
       <div style="max-width: 20rem;">
         <article class="post-card">
-          <div class="post-card-thumb" style="background: var(--color-parchment); display: flex; align-items: center; justify-content: center; font-size: 3rem;">
-            <span aria-hidden="true">🗞️</span>
-          </div>
+          <div class="post-card-thumb"></div>
           <div class="post-card-body">
             <div class="post-card-header">
               <h2 class="post-card-title"><a href="/blog/back-to-simplicity">Back to Simplicity</a></h2>
@@ -502,33 +584,41 @@
       </div>
     </div>
 
-    <h3>Post Index</h3>
+    <h3>Project Card</h3>
     <p>
-      A compact list of posts, used for "Latest posts" on the home page: the title, a dotted
-      leader in <code>--color-rule-strong</code> and the date, like a table of contents.
-      Class: <code>.post-index</code> on a <code>&lt;ul&gt;</code>.
+      The apps and the open source projects on the home page: a white card with the icon, the
+      kind of project, the title in the display face, a short description and a link. The link's
+      <code>::after</code> covers the card, which lifts 3 px with <code>--shadow</code> on hover.
+      Classes: <code>.project-card</code> in a <code>.project-grid</code>.
     </p>
     <div class="ds-specimen">
-      <span class="ds-specimen-label">Post index — example</span>
-      <ul class="post-index" style="margin: 0;">
-        <li><a href="/blog/back-to-simplicity">Back to Simplicity</a> <time datetime="2026-04-10">Apr 10, 2026</time></li>
-        <li><a href="/blog/enhanced-software-engineers">Enhanced Software Engineers</a> <time datetime="2025-04-09">Apr 9, 2025</time></li>
-      </ul>
+      <span class="ds-specimen-label">Project card — live example</span>
+      <div style="max-width: 22rem;">
+        <article class="project-card">
+          <div class="project-card-head">
+            <img class="project-icon" src="../public/function-injection-icon.svg" alt="" width="48" height="48">
+            <span class="project-kind">.NET library · open source</span>
+          </div>
+          <h3 class="project-title">Function Injection</h3>
+          <p>Every operation is a function, registered by a source generator and as fast as an interface call.</p>
+          <a class="project-link" href="https://kevinvalmo.github.io/function-injection/">Visit the website <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
     </div>
 
     <h3>Hero Image</h3>
     <p>
-      Full-width banner at the top of each article page. Maximum height 22 rem,
-      <code>object-fit: cover</code>. An absolute-positioned caption is overlaid
-      bottom-right with a semi-transparent background. The image is a
-      <code>&lt;picture&gt;</code>: an AVIF source with the JPEG as fallback, which is also the
-      <code>og:image</code>. Classes: <code>.hero-image-wrap</code> and <code>.hero-caption</code>.
+      On the home page the photo spans <code>--container-hero</code> at
+      <code>--hero-height</code>, and the intro card, in the page colour, is laid over its
+      bottom edge. On posts the hero is capped at 22 rem with <code>object-fit: cover</code>.
+      Both are a <code>&lt;picture&gt;</code>: an AVIF source with the JPEG as fallback, which is
+      also the <code>og:image</code>. The caption is a dark pill, <code>.hero-caption</code>, laid
+      over the photo: bottom right on posts, top right on the home page.
     </p>
     <div class="ds-specimen">
       <span class="ds-specimen-label">Hero wrap — structural example</span>
-      <div class="hero-image-wrap" style="max-height: 8rem; background: var(--color-parchment); display: flex; align-items: center; justify-content: center;">
-        <span style="font-size: 4rem; opacity: 0.4;" aria-hidden="true">🏔️</span>
-        <span class="hero-caption">Location Name — Author Name</span>
+      <div class="hero-image-wrap" style="height: 8rem; background: var(--bg-inset);">
+        <span class="hero-caption">Location Name - Kevin Valmorbida</span>
       </div>
     </div>
 
@@ -546,45 +636,57 @@
 
     <h3>Header &amp; Navigation</h3>
     <p>
-      The header opens with the masthead: the site name in <code>--font-serif</code> bold at
-      <code>--text-2xl</code>, linking to the home page, above a thin rule. Below it, the nav row
-      renders links in <code>--font-sans</code> uppercase at <code>--text-xs</code> with generous
-      letter-spacing, closed by a <code>3px double</code> bottom border in <code>--border</code>
-      — a double rule drawn from traditional newspaper column separators. The header is sticky
-      with a negative offset equal to <code>--masthead-height</code>: the masthead scrolls away
-      and only the nav row stays pinned. The current page carries <code>aria-current="page"</code>
-      and keeps the hover look; keyboard focus shows an accent outline via
+      One row that scrolls with the page: the site name in the sans at 600, linking to the home
+      page, and the nav pills at the other end. The current page carries
+      <code>aria-current="page"</code> and shows as a filled ink pill; the others fill with
+      <code>--bg-inset</code> on hover. Keyboard focus shows an accent outline via
       <code>:focus-visible</code>. Secondary pages, like this one, are linked from the footer.
     </p>
     <div class="ds-specimen">
       <span class="ds-specimen-label">Header — static replica</span>
       <div class="ds-header-replica">
-        <div class="masthead"><span class="masthead-title">Kevin Valmorbida</span></div>
+        <span class="masthead-title">Kevin Valmorbida</span>
         <div class="ds-nav-replica">
-          <span class="is-active">Blog <span aria-hidden="true">📖</span></span>
-          <span>About <span aria-hidden="true">🧑‍🦰</span></span>
+          <span class="is-active">Blog</span>
+          <span>About</span>
         </div>
+      </div>
+    </div>
+
+    <h3>Contact Band &amp; Footer</h3>
+    <p>
+      The home page ends on a band in <code>--color-band</code>: contour lines drawn by an inline
+      SVG in <code>--color-band-line</code>, a short statement in the display face and a light
+      pill button. Every page ends with the footer in <code>--color-band-deep</code>: the credits
+      and the text links (Colophon, RSS, LinkedIn, GitHub). Classes:
+      <code>.contact-band</code>, <code>.statement</code>, <code>.button</code>.
+    </p>
+    <div class="ds-specimen">
+      <span class="ds-specimen-label">Band — static replica</span>
+      <div class="ds-band-replica">
+        <p class="statement">Software built around your company, AI included. <em>Let's talk.</em></p>
+        <span class="button">Find me on LinkedIn <span aria-hidden="true">↗</span></span>
       </div>
     </div>
 
     <!-- ── Shadows ─────────────────────────────────────────── -->
     <h2>Shadows</h2>
-    <p>Three shadow levels. All use a warm dark-sepia base colour rather than pure black to stay in harmony with the palette.</p>
+    <p>Three shadow levels, tinted with the pine ink rather than pure black.</p>
 
     <div class="ds-specimen">
       <span class="ds-specimen-label">Shadow tokens</span>
       <div style="display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: flex-start;">
         <div style="padding: var(--space-5) var(--space-6); background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm);">
           <code style="display: block; margin-bottom: var(--space-2); font-size: var(--text-xs);">--shadow-sm</code>
-          <span style="font-family: var(--font-sans); font-size: var(--text-xs); color: var(--text-muted);">Default card</span>
+          <span style="font-size: var(--text-xs); color: var(--text-muted);">Subtle lift</span>
         </div>
         <div style="padding: var(--space-5) var(--space-6); background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);">
           <code style="display: block; margin-bottom: var(--space-2); font-size: var(--text-xs);">--shadow</code>
-          <span style="font-family: var(--font-sans); font-size: var(--text-xs); color: var(--text-muted);">Hover state</span>
+          <span style="font-size: var(--text-xs); color: var(--text-muted);">Card hover</span>
         </div>
         <div style="padding: var(--space-5) var(--space-6); background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-lg);">
           <code style="display: block; margin-bottom: var(--space-2); font-size: var(--text-xs);">--shadow-lg</code>
-          <span style="font-family: var(--font-sans); font-size: var(--text-xs); color: var(--text-muted);">Elevated overlay</span>
+          <span style="font-size: var(--text-xs); color: var(--text-muted);">Elevated overlay</span>
         </div>
       </div>
     </div>
@@ -600,9 +702,11 @@
         </tr>
       </thead>
       <tbody>
-        <tr><td><code>--radius-sm</code></td><td>0.15 rem</td><td>Tags, inline code, captions</td></tr>
-        <tr><td><code>--radius</code></td><td>0.3 rem</td><td>Nav buttons, pre blocks, specimens</td></tr>
-        <tr><td><code>--radius-lg</code></td><td>0.5 rem</td><td>Post cards, hero images</td></tr>
+        <tr><td><code>--radius-sm</code></td><td>0.25 rem</td><td>Inline code, project icons</td></tr>
+        <tr><td><code>--radius</code></td><td>0.5 rem</td><td>Pre blocks, post notes, images</td></tr>
+        <tr><td><code>--radius-lg</code></td><td>1 rem</td><td>Cards, thumbnails, specimens</td></tr>
+        <tr><td><code>--radius-xl</code></td><td>1.25 rem</td><td>Hero photos, the intro card</td></tr>
+        <tr><td><code>--radius-pill</code></td><td>999 px</td><td>Tags, nav, buttons, captions</td></tr>
       </tbody>
     </table>
 
@@ -610,11 +714,11 @@
     <h2>Design Principles</h2>
     <p>The following rules govern every visual decision on the site:</p>
     <ol>
-      <li><strong>No external dependencies.</strong> Every CSS value is defined locally. No CDN fonts, no icon libraries, no framework stylesheets.</li>
+      <li><strong>No external dependencies.</strong> Every CSS value is defined locally and the fonts are served from this site. No CDN, no icon libraries, no framework stylesheets.</li>
       <li><strong>Token-first.</strong> Raw colour hex values must never appear in CSS rules or HTML attributes — use <code>--color-*</code> or their semantic aliases.</li>
       <li><strong>Single stylesheet.</strong> All styles live in <code>public/style.css</code>. Additional stylesheets and inline <code>&lt;style&gt;</code> blocks are forbidden.</li>
-      <li><strong>Sepia warmth.</strong> The palette stays within the warm brown-amber-cream family. Cool greys and pure black are avoided.</li>
-      <li><strong>Typographic hierarchy.</strong> Heading sizes, weights, and decorative rules create clear editorial hierarchy without relying on colour alone.</li>
+      <li><strong>The trail.</strong> Snow, pine and one red, the red of the marks painted on mountain paths: it marks the way (headings, focus, hover) and nothing else.</li>
+      <li><strong>Photos first.</strong> The pictures are mine and they carry the pages; the type around them stays quiet.</li>
       <li><strong>Spacing discipline.</strong> Only <code>--space-*</code> tokens may be used for margins, paddings, and gaps. Arbitrary values break the rhythm.</li>
     </ol>
 
@@ -630,10 +734,12 @@
   <!-- Footer -->
   <footer>
     <div class="footer-inner">
-      <span class="footer-credits">Kevin Valmorbida - Software Engineer · <a href="/design/" aria-current="page">Colophon</a></span>
+      <span class="footer-credits">Kevin Valmorbida · Software Engineer</span>
       <div class="footer-links">
-        <a href="https://www.linkedin.com/in/kevinvalmorbida/" aria-label="LinkedIn">💼</a>
-        <a href="https://github.com/KevinValmo" aria-label="GitHub">🐙</a>
+        <a href="/design/" aria-current="page">Colophon</a>
+        <a href="/feed.xml">RSS</a>
+        <a href="https://www.linkedin.com/in/kevinvalmorbida/">LinkedIn</a>
+        <a href="https://github.com/KevinValmo">GitHub</a>
       </div>
     </div>
   </footer>

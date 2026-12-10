@@ -103,214 +103,291 @@
         <a class="masthead-title" href="/">Kevin Valmorbida</a>
       </div>
       <nav aria-label="Main">
-        <a href="/blog/">Blog <span aria-hidden="true">📖</span></a>
-        <a href="/" aria-current="page"
-          >About <span aria-hidden="true">🧑‍🦰</span></a
-        >
+        <a href="/blog/">Blog</a>
+        <a href="/" aria-current="page">About</a>
       </nav>
     </header>
 
     <!-- Content -->
-    <main class="container">
-      <h1>Kevin Valmorbida</h1>
-      <p><em>Software Engineer</em></p>
+    <main>
+      <figure class="home-hero">
+        <picture>
+          <source srcset="public/rifugio-campogrosso.avif" type="image/avif" />
+          <img
+            src="public/rifugio-campogrosso.jpg"
+            alt="A snowy path near Rifugio Campogrosso, with the mountains in the distance"
+            width="1440"
+            height="720"
+            fetchpriority="high"
+          />
+        </picture>
+        <figcaption class="hero-caption">
+          Rifugio Campogrosso - Kevin Valmorbida
+        </figcaption>
+      </figure>
 
-      <p>
-        I'm a full stack software engineer. I live near Vicenza and work in
-        Padua, Italy, and I build business applications on .NET and Angular:
-        ASP.NET Core APIs, Angular front ends, SQL databases, and the
-        integrations that keep them talking to the other systems of a company,
-        often in real time.
-      </p>
+      <div class="home">
+        <!-- Intro, laid over the bottom of the photo -->
+        <section class="home-intro">
+          <p class="eyebrow">Software Engineer · Italy</p>
+          <h1>Kevin Valmorbida</h1>
+          <div class="home-intro-row">
+            <p class="lede">
+              I build business applications on .NET and Angular, and the
+              integrations that keep them talking to the rest of a company.
+              <em>Then I write the simplest code that solves it.</em>
+            </p>
+            <ul class="tags" aria-label="Tech stack I work with">
+              <li class="tag">C#</li>
+              <li class="tag">ASP.NET Core</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">Angular</li>
+              <li class="tag">Azure</li>
+              <li class="tag">Docker</li>
+              <li class="tag">SQL</li>
+            </ul>
+          </div>
+        </section>
 
-      <p>
-        I've worked as a consultant and developer for almost eight years, so
-        most of my days start from someone else's problem: I try to understand
-        the process first, then write the simplest code that solves it, simple
-        enough that the next person can still change it.
-      </p>
+        <!-- About -->
+        <section class="home-section home-about" aria-labelledby="about">
+          <h2 class="section-title" id="about">About</h2>
+          <div class="home-about-text">
+            <p>
+              I've worked as a consultant and developer for almost eight years,
+              so most of my days start from someone else's problem: I try to
+              understand the process first, then write code simple enough that
+              the next person can still change it.
+            </p>
+            <p>
+              Lately I'm building things of my own too, and I write about
+              simplicity in software and about working with AI tools on the
+              <a href="/blog/">blog</a>.
+            </p>
+          </div>
+        </section>
 
-      <p>
-        Lately I'm building things of my own too. Function Injection is my first
-        open source library: in a .NET application every operation becomes a
-        function, registered by a source generator and as fast as an interface
-        call. dbmcp is an MCP server that lets an AI agent read a database,
-        and change it only when you ask and confirm. Euthymia is an Android app to face
-        anxiety one entry at a time, with an idea borrowed from the Stoics.
-        You'll find all three below.
-      </p>
+        <!-- Projects: apps and open source -->
+        <section class="home-section" aria-labelledby="built">
+          <h2 class="section-title" id="built">Things I've built</h2>
+          <div class="project-grid">
+            <!-- Library: Function Injection -->
+            <article class="project-card">
+              <div class="project-card-head">
+                <img
+                  class="project-icon"
+                  src="public/function-injection-icon.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                />
+                <span class="project-kind">.NET library · open source</span>
+              </div>
+              <h3 class="project-title">Function Injection</h3>
+              <p>
+                Every operation is a function, registered by a source generator
+                and as fast as an interface call.
+              </p>
+              <a
+                class="project-link"
+                href="https://kevinvalmo.github.io/function-injection/"
+                >Visit the website <span aria-hidden="true">↗</span></a
+              >
+            </article>
 
-      <p>
-        I write about simplicity in software and about working with AI tools on
-        the <a href="/blog/">blog</a>.
-      </p>
+            <!-- Tool: dbmcp -->
+            <article class="project-card">
+              <div class="project-card-head">
+                <img
+                  class="project-icon"
+                  src="public/dbmcp-icon.svg"
+                  alt=""
+                  width="48"
+                  height="48"
+                />
+                <span class="project-kind">MCP server · open source</span>
+              </div>
+              <h3 class="project-title">dbmcp</h3>
+              <p>
+                Gives an AI agent read-only access to SQL Server, PostgreSQL,
+                SQLite and Oracle, and changes data only after you confirm.
+                Windows, Linux and macOS.
+              </p>
+              <a class="project-link" href="https://kevinvalmo.github.io/dbmcp/"
+                >Visit the website <span aria-hidden="true">↗</span></a
+              >
+            </article>
 
-      <p>
-        If your company needs software built around the way it works, or wants
-        to bring AI into the tools it already uses, let's talk: you'll find me
-        on
-        <a href="https://www.linkedin.com/in/kevinvalmorbida/">LinkedIn</a>.
-      </p>
+            <!-- App: Euthymia -->
+            <article class="project-card">
+              <div class="project-card-head">
+                <img
+                  class="project-icon"
+                  src="public/euthymia-icon.png"
+                  alt=""
+                  width="48"
+                  height="48"
+                />
+                <span class="project-kind">Android app</span>
+              </div>
+              <h3 class="project-title">Euthymia</h3>
+              <p>
+                A journal to understand, track and face anxiety one entry at a
+                time, with an idea borrowed from the Stoics.
+              </p>
+              <a
+                class="project-link"
+                href="https://play.google.com/store/apps/details?id=com.euthymia.app"
+                >Get it on Google Play <span aria-hidden="true">↗</span></a
+              >
+            </article>
+          </div>
+        </section>
 
-      <hr />
+        <!-- Latest posts -->
+        <section class="home-section" aria-labelledby="latest">
+          <div class="section-head">
+            <h2 class="section-title" id="latest">From the blog</h2>
+            <a href="/blog/">All posts <span aria-hidden="true">→</span></a>
+          </div>
+          <!-- Keep the three newest posts, newest first -->
+          <div class="post-list">
+            <article class="post-card">
+              <div class="post-card-thumb">
+                <img
+                  src="public/limone-garda.low.jpg"
+                  alt=""
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="post-card-body">
+                <div class="post-card-header">
+                  <h3 class="post-card-title">
+                    <a href="/blog/back-to-simplicity">Back to Simplicity</a>
+                  </h3>
+                  <small
+                    ><em
+                      ><time datetime="2026-04-10">Apr 10, 2026</time></em
+                    ></small
+                  >
+                </div>
+                <p>
+                  Why I no longer use frameworks, libraries and development
+                  tools for this blog.
+                </p>
+              </div>
+            </article>
 
-      <p><em>Tech stack I work with:</em></p>
-      <div class="tags">
-        <span class="tag">C#</span>
-        <span class="tag">ASP.NET Core</span>
-        <span class="tag">TypeScript</span>
-        <span class="tag">Angular</span>
-        <span class="tag">Azure</span>
-        <span class="tag">Docker</span>
-        <span class="tag">SQL</span>
+            <article class="post-card">
+              <div class="post-card-thumb">
+                <img
+                  src="public/rifugio-campogrosso.low.jpg"
+                  alt=""
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="post-card-body">
+                <div class="post-card-header">
+                  <h3 class="post-card-title">
+                    <a href="/blog/enhanced-software-engineers"
+                      >Enhanced Software Engineers</a
+                    >
+                  </h3>
+                  <small
+                    ><em><time datetime="2025-04-09">Apr 9, 2025</time></em></small
+                  >
+                </div>
+                <p>
+                  We are living in a world where enhancement applies to our
+                  work.
+                </p>
+              </div>
+            </article>
+
+            <article class="post-card">
+              <div class="post-card-thumb">
+                <img
+                  src="public/ponale-garda-lake.low.jpg"
+                  alt=""
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="post-card-body">
+                <div class="post-card-header">
+                  <h3 class="post-card-title">
+                    <a href="/blog/my-first-post">Welcome to my blog</a>
+                  </h3>
+                  <small
+                    ><em
+                      ><time datetime="2024-08-26">Aug 26, 2024</time></em
+                    ></small
+                  >
+                </div>
+                <p>
+                  My first blog post on my new blog, powered by Analog, the
+                  Angular meta-framework.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
       </div>
 
-      <h2>Apps</h2>
-      <p><em>Products I've designed and shipped.</em></p>
-
-      <div class="app-list">
-        <!-- App: Euthymia -->
-        <article class="app-card">
-          <div class="app-card-head">
-            <img
-              class="app-icon"
-              src="public/euthymia-icon.png"
-              alt="Euthymia app icon"
-              width="52"
-              height="52"
-            />
-            <h3 class="app-title">Euthymia — Face Anxiety Journal</h3>
-          </div>
-          <p>
-            A journaling app that helps you understand, track, and face anxiety
-            one entry at a time.
-          </p>
-          <div class="app-card-footer">
-            <div class="tags">
-              <span class="tag">Android</span>
-              <span class="tag">Wellbeing</span>
-              <span class="tag">Journaling</span>
-            </div>
-            <a
-              class="app-store-link"
-              href="https://play.google.com/store/apps/details?id=com.euthymia.app"
-              target="_blank"
-              rel="noopener"
-            >
-              <span aria-hidden="true">▶</span> Google Play
-            </a>
-          </div>
-        </article>
-      </div>
-
-      <h2>Open source</h2>
-      <p><em>Libraries and tools I've written and released.</em></p>
-
-      <div class="app-list">
-        <!-- Library: Function Injection -->
-        <article class="app-card">
-          <div class="app-card-head">
-            <img
-              class="app-icon"
-              src="public/function-injection-icon.svg"
-              alt="Function Injection logo"
-              width="52"
-              height="52"
-            />
-            <h3 class="app-title">Function Injection</h3>
-          </div>
-          <p>
-            A .NET library where every operation is a function, registered by a
-            source generator and as fast as an interface call.
-          </p>
-          <div class="app-card-footer">
-            <div class="tags">
-              <span class="tag">.NET</span>
-              <span class="tag">NuGet</span>
-              <span class="tag">Open source</span>
-            </div>
-            <a
-              class="app-store-link"
-              href="https://kevinvalmo.github.io/function-injection/"
-              target="_blank"
-              rel="noopener"
-            >
-              <span aria-hidden="true">↗</span> Website
-            </a>
-          </div>
-        </article>
-
-        <!-- Tool: dbmcp -->
-        <article class="app-card">
-          <div class="app-card-head">
-            <img
-              class="app-icon"
-              src="public/dbmcp-icon.svg"
-              alt="dbmcp logo"
-              width="52"
-              height="52"
-            />
-            <h3 class="app-title">dbmcp</h3>
-          </div>
-          <p>
-            An MCP server for Windows, Linux and macOS that gives an AI agent read-only
-            access to SQL Server, PostgreSQL, SQLite and Oracle, and changes data
-            only after you confirm.
-          </p>
-          <div class="app-card-footer">
-            <div class="tags">
-              <span class="tag">MCP</span>
-              <span class="tag">.NET</span>
-              <span class="tag">Open source</span>
-            </div>
-            <a
-              class="app-store-link"
-              href="https://kevinvalmo.github.io/dbmcp/"
-              target="_blank"
-              rel="noopener"
-            >
-              <span aria-hidden="true">↗</span> Website
-            </a>
-          </div>
-        </article>
-      </div>
-
-      <h2>Latest posts</h2>
-      <!-- Keep the three newest posts, newest first -->
-      <ul class="post-index">
-        <li>
-          <a href="/blog/back-to-simplicity">Back to Simplicity</a>
-          <time datetime="2026-04-10">Apr 10, 2026</time>
-        </li>
-        <li>
-          <a href="/blog/enhanced-software-engineers"
-            >Enhanced Software Engineers</a
+      <!-- Contact -->
+      <section class="contact-band" aria-labelledby="contact">
+        <svg
+          class="contour"
+          aria-hidden="true"
+          focusable="false"
+          viewBox="0 0 1200 420"
+          preserveAspectRatio="xMidYMid slice"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.4"
+        >
+          <path d="M-20 330 C 180 250, 320 380, 520 300 S 860 180, 1220 260" />
+          <path d="M-20 300 C 170 220, 330 340, 530 268 S 870 150, 1220 228" />
+          <path d="M-20 268 C 160 190, 340 300, 540 236 S 880 120, 1220 196" />
+          <path d="M-20 236 C 150 160, 350 262, 550 204 S 890 92, 1220 164" />
+          <path d="M-20 204 C 140 132, 360 224, 560 172 S 900 66, 1220 132" />
+          <path d="M-20 172 C 130 104, 370 186, 570 140 S 910 40, 1220 100" />
+          <path
+            d="M760 130 C 820 96, 930 92, 960 128 S 860 186, 790 168 S 720 150, 760 130 Z"
+          />
+          <path
+            d="M800 132 C 840 112, 905 112, 920 132 S 860 160, 820 152 S 780 144, 800 132 Z"
+          />
+        </svg>
+        <div class="contact-band-inner">
+          <h2 class="statement" id="contact">
+            Software built around your company, AI included.
+            <em>Let's talk.</em>
+          </h2>
+          <a class="button" href="https://www.linkedin.com/in/kevinvalmorbida/"
+            >Find me on LinkedIn <span aria-hidden="true">↗</span></a
           >
-          <time datetime="2025-04-09">Apr 9, 2025</time>
-        </li>
-        <li>
-          <a href="/blog/my-first-post">Welcome to my blog</a>
-          <time datetime="2024-08-26">Aug 26, 2024</time>
-        </li>
-      </ul>
-      <p><a href="/blog/">All posts →</a></p>
+        </div>
+      </section>
     </main>
 
     <!-- Footer -->
     <footer>
       <div class="footer-inner">
-        <span class="footer-credits"
-          >Kevin Valmorbida - Software Engineer ·
-          <a href="/design/">Colophon</a></span
-        >
+        <span class="footer-credits">Kevin Valmorbida · Software Engineer</span>
         <div class="footer-links">
-          <a
-            href="https://www.linkedin.com/in/kevinvalmorbida/"
-            aria-label="LinkedIn"
-          >
-            💼
-          </a>
-          <a href="https://github.com/KevinValmo" aria-label="GitHub"> 🐙 </a>
+          <a href="/design/">Colophon</a>
+          <a href="/feed.xml">RSS</a>
+          <a href="https://www.linkedin.com/in/kevinvalmorbida/">LinkedIn</a>
+          <a href="https://github.com/KevinValmo">GitHub</a>
         </div>
       </div>
     </footer>

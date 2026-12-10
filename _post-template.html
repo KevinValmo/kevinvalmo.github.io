@@ -11,7 +11,8 @@
   3. Add the post card to the top of blog/index.html (thumbnail = the .low.jpg
      variant). The first two cards load eagerly: drop loading="lazy" from the
      new card and add it to the card that moves to the second row.
-  4. Add the post to "Latest posts" in index.html (keep the three newest).
+  4. Add the post card to "From the blog" in index.html and drop the oldest
+     (keep the three newest): same markup, <h3> title, no tags, lazy thumbnail.
   5. Add an <entry> to feed.xml and bump its <updated> date.
   6. Add the post URL to sitemap.xml.
   7. Delete this comment.
@@ -73,8 +74,8 @@
         <a class="masthead-title" href="/">Kevin Valmorbida</a>
       </div>
       <nav aria-label="Main">
-        <a href="/blog/">Blog <span aria-hidden="true">📖</span></a>
-        <a href="/">About <span aria-hidden="true">🧑‍🦰</span></a>
+        <a href="/blog/">Blog</a>
+        <a href="/">About</a>
       </nav>
     </header>
 
@@ -140,18 +141,12 @@
     <!-- Footer -->
     <footer>
       <div class="footer-inner">
-        <span class="footer-credits"
-          >Kevin Valmorbida - Software Engineer ·
-          <a href="/design/">Colophon</a></span
-        >
+        <span class="footer-credits">Kevin Valmorbida · Software Engineer</span>
         <div class="footer-links">
-          <a
-            href="https://www.linkedin.com/in/kevinvalmorbida/"
-            aria-label="LinkedIn"
-          >
-            💼
-          </a>
-          <a href="https://github.com/KevinValmo" aria-label="GitHub"> 🐙 </a>
+          <a href="/design/">Colophon</a>
+          <a href="/feed.xml">RSS</a>
+          <a href="https://www.linkedin.com/in/kevinvalmorbida/">LinkedIn</a>
+          <a href="https://github.com/KevinValmo">GitHub</a>
         </div>
       </div>
     </footer>
