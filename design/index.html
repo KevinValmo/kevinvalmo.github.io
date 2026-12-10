@@ -21,6 +21,8 @@
   <link rel="icon" href="../public/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../public/apple-touch-icon.png">
   <link rel="alternate" type="application/atom+xml" title="Kevin Valmorbida — Blog" href="/feed.xml">
+  <link rel="preload" href="../public/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../public/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../public/style.css">
 </head>
 <body>
@@ -268,7 +270,10 @@
       License. They are served from <code>public/fonts/</code> as latin <code>woff2</code>
       subsets, with their licences beside them: no font CDN. Instrument Serif sets every heading
       and the large statements; Instrument Sans, a variable font from 400 to 700, sets the text,
-      the labels and the navigation. Code uses the system's monospaced font.
+      the labels and the navigation. Code uses the system's monospaced font. Every page
+      preloads the two upright faces, and the <code>@font-face</code> rules use
+      <code>font-display: fallback</code>: the browser waits about 100 ms for the font before
+      showing the system one, so moving between pages never flashes the fallback.
     </p>
 
     <div class="ds-specimen">

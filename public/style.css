@@ -9,14 +9,16 @@
    0 · FONTS
    Latin subsets of Instrument Sans and Instrument Serif
    (SIL Open Font License 1.1, licences beside the files).
-   Self-hosted: no font CDN.
+   Self-hosted: no font CDN. Every page preloads the two upright
+   faces; "fallback" waits about 100 ms for them before showing the
+   system font, so a cached or preloaded font never flashes.
    ============================================================ */
 @font-face {
   font-family: "Instrument Sans";
   src: url("fonts/instrument-sans.woff2") format("woff2");
   font-weight: 400 700;
   font-style: normal;
-  font-display: swap;
+  font-display: fallback;
 }
 
 @font-face {
@@ -24,7 +26,7 @@
   src: url("fonts/instrument-sans-italic.woff2") format("woff2");
   font-weight: 400 700;
   font-style: italic;
-  font-display: swap;
+  font-display: fallback;
 }
 
 @font-face {
@@ -32,7 +34,7 @@
   src: url("fonts/instrument-serif.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
-  font-display: swap;
+  font-display: fallback;
 }
 
 @font-face {
@@ -40,7 +42,7 @@
   src: url("fonts/instrument-serif-italic.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
-  font-display: swap;
+  font-display: fallback;
 }
 
 /* ============================================================
